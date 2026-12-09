@@ -1,0 +1,25 @@
+def divisores(num):
+    lista = []
+    for x in range(1, num):
+        if num % x == 0:
+            lista.append(x)
+    return lista
+
+
+def amigos(a, b):
+    if sum(divisores(a)) == b and sum(divisores(b)) == a:
+        return True
+    else:
+        return False
+
+
+parejas = []
+
+for numero in range(1, 1000001):
+    posible_amigo = sum(divisores(numero))
+
+    if posible_amigo > numero and posible_amigo <= 1000000:
+        if amigos(numero, posible_amigo):
+            parejas.append((numero, posible_amigo))
+
+print(parejas)

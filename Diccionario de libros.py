@@ -1,6 +1,6 @@
 import random
 
-# Diccionario de ejemplo 
+
 libros_paginas = {
     "Cien años de soledad": 471,
     "El señor de los anillos: La comunidad del anillo": 576,
